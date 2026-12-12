@@ -9,11 +9,11 @@ TrackNetV3 is a semantic segmentation tracking network.
 
 It has the most advanced accuracy in the current TrackNet system, and also has the best accuracy for Few Shot Learning!
 
-## [AI CUP 2025](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution) · Gold Medal Solution
+## [AI CUP 2025](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution) · Table Tennis Gold Medal
 
-We selected 951 of 11,873 features derived from six-axis sensor data recorded during table tennis strokes. Using these features, we trained four XGBoost classifiers to predict players’ years of experience, skill level, playing hand, and gender. Our team ranked **first on the private leaderboard**.
+Our team, **TEAM_7477**, ranked **1st on the private leaderboard** in the AI CUP 2025 smart racket competition with a score of **0.840163**. We selected 951 of 11,873 features from six-axis table tennis sensor data and trained four XGBoost classifiers to predict players’ years of experience, skill level, playing hand and gender.
 
-[Reproduction Guide](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/USAGE.md) · [Download Data and Models](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
+[Reproduction Guide](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/REPRODUCE.md) · [Download Data and Models](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
 
 ## About Me
 
