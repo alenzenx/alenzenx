@@ -2,11 +2,11 @@
 
 ## [TrackNetV3](https://github.com/alenzenx/TrackNetV3) · Badminton Shuttlecock Tracking
 
+[![Stars](https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&label=Stars&logo=github&labelColor=102838&color=f5c542)](https://github.com/alenzenx/TrackNetV3/stargazers) [![Forks](https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&label=Forks&labelColor=102838&color=13776f)](https://github.com/alenzenx/TrackNetV3/forks) [![Python](https://img.shields.io/github/languages/top/alenzenx/TrackNetV3?style=flat&label=Python&labelColor=102838&color=13776f)](https://github.com/alenzenx/TrackNetV3)
+
 TrackNetV3 is a semantic segmentation tracking network.
 
 It has the most advanced accuracy in the current TrackNet system, and also has the best accuracy for Few Shot Learning!
-
-[![Stars](https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/stargazers) [![Forks](https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/forks) [![Python](https://img.shields.io/github/languages/top/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3)
 
 ## [AI CUP 2025](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution) · Gold Medal Solution
 
