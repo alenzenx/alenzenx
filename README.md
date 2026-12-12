@@ -1,8 +1,10 @@
 ![Alen Zenx — Sports AI & Language Models](./court.svg)
 
-## [TrackNetV3](https://github.com/alenzenx/TrackNetV3) · 羽球追蹤
+## [TrackNetV3](https://github.com/alenzenx/TrackNetV3) · Badminton Shuttlecock Tracking
 
-我在 TrackNet 中加入 Attention，用連續三格畫面追蹤羽球。去除雜訊後，就能畫出球路、推算擊球時刻。
+TrackNetV3 is a semantic segmentation tracking network.
+
+It has the most advanced accuracy in the current TrackNet system, and also has the best accuracy for Few Shot Learning!
 
 [![Stars](https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/stargazers) [![Forks](https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/forks) [![Python](https://img.shields.io/github/languages/top/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3)
 
