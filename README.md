@@ -2,7 +2,8 @@
 
 ## [TrackNetV3](https://github.com/alenzenx/TrackNetV3) · Badminton Shuttlecock Tracking
 
-[![Stars](https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&label=Stars&logo=github&labelColor=102838&color=f5c542)](https://github.com/alenzenx/TrackNetV3/stargazers) [![Forks](https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&label=Forks&labelColor=102838&color=13776f)](https://github.com/alenzenx/TrackNetV3/forks) [![Python](https://img.shields.io/github/languages/top/alenzenx/TrackNetV3?style=flat&label=Python&labelColor=102838&color=13776f)](https://github.com/alenzenx/TrackNetV3)
+<a href="https://github.com/alenzenx/TrackNetV3/stargazers"><img height="32" alt="Stars" src="https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&amp;label=Stars&amp;logo=github&amp;labelColor=102838&amp;color=f5c542"></a>
+<a href="https://github.com/alenzenx/TrackNetV3/forks"><img height="32" alt="Forks" src="https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&amp;label=Forks&amp;labelColor=102838&amp;color=13776f"></a>
 
 TrackNetV3 is a semantic segmentation tracking network.
 
