@@ -12,7 +12,7 @@ It has the most advanced accuracy in the current TrackNet system, and also has t
 
 We selected 951 of 11,873 features derived from six-axis sensor data recorded during table tennis strokes. Using these features, we trained four XGBoost classifiers to predict players’ years of experience, skill level, playing hand, and gender. Our team ranked **first on the private leaderboard**.
 
-[重現步驟](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/USAGE.md) · [資料與模型下載](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
+[Reproduction Guide](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/USAGE.md) · [Download Data and Models](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
 
 ## 關於我
 
