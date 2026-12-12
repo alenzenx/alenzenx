@@ -8,9 +8,9 @@ It has the most advanced accuracy in the current TrackNet system, and also has t
 
 [![Stars](https://img.shields.io/github/stars/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/stargazers) [![Forks](https://img.shields.io/github/forks/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3/forks) [![Python](https://img.shields.io/github/languages/top/alenzenx/TrackNetV3?style=flat&color=13776f)](https://github.com/alenzenx/TrackNetV3)
 
-## [AI CUP 2025](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution) · 金牌解法
+## [AI CUP 2025](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution) · Gold Medal Solution
 
-我們從桌球揮拍資料的 11,873 個特徵中選出 951 個，用 XGBoost 預測球齡、等級、持拍手和性別，拿下**競賽冠軍**。
+We selected 951 of 11,873 features derived from six-axis sensor data recorded during table tennis strokes. Using these features, we trained four XGBoost classifiers to predict players’ years of experience, skill level, playing hand, and gender. Our team ranked **first on the private leaderboard**.
 
 [重現步驟](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/USAGE.md) · [資料與模型下載](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
 
