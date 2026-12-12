@@ -14,6 +14,16 @@ We selected 951 of 11,873 features derived from six-axis sensor data recorded du
 
 [Reproduction Guide](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/blob/main/USAGE.md) · [Download Data and Models](https://github.com/alenzenx/AICUP2025-Gold-Medal-Solution/releases/latest)
 
-## 關於我
+## About Me
 
-嗨，我是 **Alen**，中興大學資管所碩士生。我喜歡用 AI 分析比賽影片和感測資料，研究球路與揮拍動作。
+**2025 · Champion 🥇｜冠軍**<br>
+[AI CUP 2025 · Precise Analysis of Table Tennis Smart Racket Data Competition](https://www.aicup.tw/_files/ugd/7fbdbf_6ae6682a4c6f48a99bb4f2063371ac0f.pdf)<br>
+教育部全國大專校院人工智慧競賽 · 桌球智慧球拍資料的精準分析競賽
+
+**2024 · Finalist｜入圍**<br>
+[National Technical and Vocational University Student Practical Project Competition and Exhibition](https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F3DE63D4CC2A0C95)<br>
+全國技專校院學生實務專題製作競賽暨成果展 · 資工通訊群
+
+**2026 · Excellence Award｜優等獎**<br>
+[Corning Future Innovator Competition](https://corninginnovator.bhuntr.com/)<br>
+康寧創星家－創新應用競賽
